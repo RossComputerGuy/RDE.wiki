@@ -13,4 +13,4 @@ Required Packages:
 * `pnmixer`
 * `openbox`
 
-After installing the required packages, run `install.sh` as root.
+After installing the required packages, run `make install` as root.
