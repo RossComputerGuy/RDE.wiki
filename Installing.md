@@ -12,5 +12,6 @@ Required Packages:
 * `fbpanel`
 * `pnmixer`
 * `openbox`
+* `oblogout`
 
 After installing the required packages, run `make install` as root.
