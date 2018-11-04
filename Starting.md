@@ -1,0 +1,1 @@
+To start RDE, you must run it in an xinit file and simply add `start-rde` to the file.
