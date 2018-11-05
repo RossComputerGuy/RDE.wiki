@@ -2,7 +2,7 @@ In the future, we'll have AUR, Debian, and rpm packages available so you won't h
 
 Required Packages:
 * `compton`
-* `twmnd`
+* `twmn`
 * `guake`
 * `conky`
 * `hsetroot`
