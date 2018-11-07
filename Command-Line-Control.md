@@ -1,0 +1,1 @@
+You can control RDE from the command line since it uses DBus and you can do this through the `rdectl` command. The only actions that you can do are: `kill` and `wallpaper`. Kill will, obviously, kills the desktop environment and wallpaper sets the wallpaper. If the command isn't found, then you don't have the version(s) that has this shipped.
