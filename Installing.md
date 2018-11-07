@@ -1,5 +1,3 @@
-In the future, we'll have AUR, Debian, and rpm packages available so you won't have to worry about manually installing the packages required.
-
 Required Packages:
 * `compton`
 * `twmn`
