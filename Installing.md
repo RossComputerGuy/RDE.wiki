@@ -13,4 +13,4 @@ Required Packages:
 * `openbox`
 * `oblogout`
 
-After installing the required packages, run `npm install -g https://github.com/Ross-Technologies/RDE` as root.
+After installing the required packages, run `npm install -g https://github.com/Ross-Technologies/RDE`.
