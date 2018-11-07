@@ -9,7 +9,7 @@ Required Packages:
 * `gdesklets`
 * `paramano`
 * `nm-applet`
-* `node`
+* `nodejs`
 * `fbpanel`
 * `pnmixer`
 * `openbox`
