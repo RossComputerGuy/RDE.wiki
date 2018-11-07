@@ -9,9 +9,10 @@ Required Packages:
 * `gdesklets`
 * `paramano`
 * `nm-applet`
+* `node`
 * `fbpanel`
 * `pnmixer`
 * `openbox`
 * `oblogout`
 
-After installing the required packages, run `make install` as root.
+After installing the required packages, run `npm install -g https://github.com/Ross-Technologies/RDE` as root.
