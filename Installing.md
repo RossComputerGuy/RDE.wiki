@@ -7,6 +7,7 @@ Required Packages:
 * `gdesklets`
 * `paramano`
 * `nm-applet`
+* `fbpanel`
 * `nodejs`
 * `pnmixer`
 * `openbox`
