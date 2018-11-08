@@ -8,7 +8,6 @@ Required Packages:
 * `paramano`
 * `nm-applet`
 * `nodejs`
-* `fbpanel`
 * `pnmixer`
 * `openbox`
 * `oblogout`
