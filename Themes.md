@@ -9,8 +9,9 @@ The themes for RDE are stored in `~/.local/share/rde/themes`. Themes can overrid
 # theme.json
 * `name`: The name of the theme.
 * `description`: The description of the theme.
-* `overrides`: An array of things the theme overrides (Items can be: `wallpaper`, `sounds`, `pulseaudio`, `conky`, `fbpanel`, `rde-panel`, `startup`)
+* `overrides`: An array of things the theme overrides (Items can be: `wallpaper`, `sounds`, `pulseaudio`, `conky`, `fbpanel`, `rde-panel`, `startup`, and `wm`)
 * `sounds`: An object of the sound files (Keys can be: `startup`)
 * `images`: An object of the image files (Keys can be: `wallpaper`)
 * `config`: An object of the config files (Keys can be: `pulseaudio`, `conky`, `fbpanel`, and `rde-panel`)
 * `startup`: An array of the programs that will start up instead of some of the original ones.
+* `wm`: Set this to the command used for the window manager if the `wm` override is set.
