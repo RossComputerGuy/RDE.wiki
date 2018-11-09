@@ -1,4 +1,4 @@
-Here are some screenshots:
+Here are some screenshots with different themes.
 
 # Default theme
 ![First screenshot with the new wallpaper](https://i.imgur.com/6BuCi0T.png)
