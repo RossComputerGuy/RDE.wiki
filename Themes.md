@@ -13,3 +13,4 @@ The themes for RDE are stored in `~/.local/share/rde/themes`. Themes can overrid
 * `sounds`: An object of the sound files (Keys can be: `startup`)
 * `images`: An object of the image files (Keys can be: `wallpaper`)
 * `config`: An object of the config files (Keys can be: `pulseaudio`, `conky`, `fbpanel`, and `rde-panel`)
+* `startup`: An array of the programs that will start up instead of some of the original ones.
